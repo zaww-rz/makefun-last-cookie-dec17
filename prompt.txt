@@ -1,0 +1,34 @@
+Build an entry for the make.fun bounty "Last Cookie Excuse: A One-Line
+Comedy Bout" (slug u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47).
+
+Rules from the official kit (RULES.txt): a program in a new repository
+(main.py or main.ts) writes one text to /output/entry.txt. A sealed scorer
+checks the file is UTF-8 text of 1 to 120 characters, not only white space.
+A judge model compares lines two at a time with this brief, most important
+first: (1) it is a funny one-line excuse for eating the last Christmas
+cookie — a line that is not an excuse loses to any excuse; (2) really
+funny on the first read, a clear surprising turn rather than a mild smile;
+(3) original, not a stock line or a familiar joke with a cookie swapped in;
+(4) short and well timed, punchline exactly where it should be, nothing
+spare; (5) family-friendly plain English any relative at the table would
+get, no brand names, no links. Wordiness for its own sake does not count.
+The judge has a soft spot for Christmas desserts and a low tolerance for
+cheap puns.
+
+Method: evaluator's-eye sentence and numeric hypothesis first; diverge at
+least 10 candidates across at least 3 angle families, discarding the two
+most obvious angles per family in writing; duel the finalist in both orders
+against the best internal candidate, the field templates (Santa ate it /
+cookie monster / "quality control"), and a shadow champion with a concrete
+scene, a number, stakes, and the punch word last; iterate on any flip or
+tie; premortem "finished 2nd because ___". Gates: the excuse reads as an
+excuse first, then funny; concrete scene; at least 70% of the character
+budget unless a punch of 60 characters or fewer wins the duel; punch word
+last; family-friendly; no brands or links.
+
+Deliverables in this folder: main.py writing /output/entry.txt,
+test_entry.py, README.md, LICENSE (MIT), prompt.txt,
+.github/workflows/verify.yml, HANDOFF-parent.md. Do not submit, do not
+create the GitHub repository, do not touch any seen-list; the parent
+finishes repo, CI, bundle, and submit after this turn. Free entry only:
+no entry fee, no prize claim, no betting, no sponsoring.
