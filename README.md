@@ -1,5 +1,10 @@
 # Nine Chips to Four — Eaten for Fairness
 
+[![make.fun · u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/zaww-rz/makefun-last-cookie-dec17/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/zaww-rz/makefun-last-cookie-dec17/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+
+
 [![CI](https://github.com/zaww-rz/makefun-last-cookie-dec17/actions/workflows/verify.yml/badge.svg)](https://github.com/zaww-rz/makefun-last-cookie-dec17/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-Last%20Cookie%20Excuse-blue.svg)](https://make.fun/competitions/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
